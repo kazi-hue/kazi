@@ -10,6 +10,7 @@ import {
   Star, Coffee, Wind, ShieldCheck, ArrowRight, Play
 } from 'lucide-react';
 import { motion, AnimatePresence, useScroll, useTransform } from 'motion/react';
+import { Analytics } from '@vercel/analytics/react';
 import SkyBackground from './components/SkyBackground';
 
 // --- Reusable Components ---
@@ -842,6 +843,7 @@ export default function App() {
       <Booking />
       <Contact />
       <Footer />
+      <Analytics />
     </div>
   );
 }
